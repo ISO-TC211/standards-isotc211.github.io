@@ -565,6 +565,15 @@
   iso_id: 66197
   published: '2016-11-28'
   pending: false
+- reference: ISO 19157-3:2026
+  title: 'Geographic information — Data quality — Part 3: Data quality measures register'
+  number: '19157'
+  part: '3'
+  edition: 1
+  type: IS
+  iso_id: 87032
+  published: '2026-12-01'
+  pending: false
 - reference: ISO/TS 19159-1:2014
   title: 'Geographic information — Calibration and validation of remote sensing imagery
     sensors and data — Part 1: Optical sensors'
